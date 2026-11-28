@@ -154,5 +154,12 @@ if(tg&&tg.openTelegramLink)tg.openTelegramLink(u);else open(u,"_blank")});
 dibujar();
 if(!tu){$("prev").hidden=false;usuario({id:0,first_name:"Vista previa"})}
 else if(!tu.username)$("gate").classList.add("on");
-else{usuario(tu);uid=tu.id;dibujar();cargar()}
-</script></body></html>q
+else{usuario(tu);uid=tu.id;dibujar();cargar()} (function(){
+const st=document.createElement("style");
+st.textContent="body{font-size:0}.app>section,.app>.bn,nav,.gate,.toast{font-size:16px}.back{display:none}.sec{padding-top:58px}.volver{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));left:12px;z-index:15;display:none;align-items:center;font:inherit;font-weight:700;font-size:.95rem;color:#1a1100;background:linear-gradient(180deg,#ffc928,#ff9a00);border:0;border-radius:999px;padding:9px 16px;box-shadow:0 4px 14px rgba(0,0,0,.5);cursor:pointer}.volver.on{display:flex}";
+document.head.appendChild(st);
+const b=document.createElement("button");b.className="volver";b.textContent="‹ Atrás";b.onclick=()=>ir("inicio");document.body.appendChild(b);
+const o=ir;ir=function(s){o(s);b.classList.toggle("on",s!=="inicio");if(tg&&tg.BackButton){s==="inicio"?tg.BackButton.hide():tg.BackButton.show()}};
+if(tg&&tg.BackButton)tg.BackButton.onClick(()=>ir("inicio"));
+})();w
+</script></body></html>

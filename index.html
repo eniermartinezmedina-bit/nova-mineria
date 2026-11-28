@@ -3,75 +3,12 @@
 <meta name="theme-color" content="#0b0905"><title>Nova Minería</title>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
-<style>
-:root{--img:url("diseno.png");--bg:#0b0905;--l:#3a2a0c;--m:#b7ab93;--g:#ffc21a;--ok:#3ddc97;--no:#ff6b6b;color-scheme:dark}
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{margin:0;background:var(--bg);color:#fff;font-family:Roboto,system-ui,sans-serif;line-height:1.4}
-.app{max-width:560px;margin:0 auto;padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
-.hero{aspect-ratio:1024/556;background:var(--img) no-repeat top/100% auto;border-bottom:2px solid var(--g);box-shadow:0 6px 22px rgba(255,170,0,.45)}
-.i{flex:none;--u:calc(var(--s)/var(--z));width:var(--s);height:var(--s);background:var(--img) no-repeat calc(var(--x)*var(--u)*-1) calc(var(--y)*var(--u)*-1)/calc(1024*var(--u)) auto}
-.pad{padding:14px 14px 0}
-.welcome{display:flex;align-items:center;gap:12px;padding:10px 10px 10px 12px;border-radius:16px;border:2px solid #b7871a;background:linear-gradient(100deg,#271d11,#120f0a 60%,#221605);box-shadow:0 0 16px rgba(255,170,0,.3)}
-.star{border-radius:50%}
-.wt{flex:1;min-width:0}.wt b{display:block;font-size:1.02rem}.wt b span{color:var(--g)}.wt small{font-size:.78rem;color:#e8dcc4}
-.pill{display:flex;align-items:center;gap:8px;border-radius:14px;padding:8px 12px;color:#1a1100;background:linear-gradient(180deg,#ffd44a,#ffa800);box-shadow:0 0 12px rgba(255,170,0,.55)}
-.pill .i{border-radius:6px}.pill b{display:block;font-size:1.15rem;line-height:1.1}.pill small{font-size:.72rem}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
-.tile{display:flex;align-items:center;gap:4px;min-height:78px;padding:8px 10px 8px 6px;border-radius:16px;border:2px solid var(--bc);background:linear-gradient(100deg,var(--b1),var(--b2));box-shadow:0 0 14px var(--gl),inset 0 0 18px rgba(255,255,255,.06);color:#fff;text-align:left;font:inherit;cursor:pointer}
-.tile .i{-webkit-mask-image:radial-gradient(circle,#000 48%,transparent 70%);mask-image:radial-gradient(circle,#000 48%,transparent 70%)}
-.tx{flex:1;min-width:0}.tx b{display:block;font-size:1.02rem;line-height:1.15}.tx small{font-size:.76rem;color:#dfe6ff;line-height:1.25}
-.tile em{font-style:normal;font-size:1.7rem;opacity:.9}
-.mis{--bc:#2f7bff;--b1:#002461;--b2:#003a9e;--gl:rgba(47,123,255,.45)}
-.ref{--bc:#22d36e;--b1:#006933;--b2:#014536;--gl:rgba(34,211,110,.4)}
-.rank{--bc:#f0b429;--b1:#8a5a00;--b2:#4a3006;--gl:rgba(240,180,41,.45)}
-.rec{--bc:#a04cff;--b1:#5a06b4;--b2:#2d0170;--gl:rgba(160,76,255,.45)}
-.perf{--bc:#3fd02b;--b1:#2f7a00;--b2:#154207;--gl:rgba(63,208,43,.4)}
-.sop{--bc:#1fa8ff;--b1:#006fa3;--b2:#01316a;--gl:rgba(31,168,255,.45)}
-.banner{display:flex;align-items:center;gap:8px;margin-top:12px;padding:8px 10px 8px 6px;border-radius:16px;border:2px solid #ffb21f;background:linear-gradient(100deg,#713a02,#301b01 55%,#291703);box-shadow:0 0 18px rgba(255,170,0,.5)}
-.gb{--u:calc(104px/238);flex:none;width:104px;height:68px;border-radius:10px;background:var(--img) no-repeat calc(-24*var(--u)) calc(-1180*var(--u))/calc(1024*var(--u)) auto}
-.bt{flex:1;min-width:0}.bt b{display:block;font-size:1.02rem}.bt small{font-size:.74rem;color:#f3e6c9;line-height:1.25}
-.go{flex:none;font:inherit;font-weight:700;font-size:.9rem;color:#1a1100;background:linear-gradient(180deg,#ffc928,#ff9a00);border:0;border-radius:999px;padding:10px 14px;cursor:pointer;white-space:nowrap}
-nav{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;justify-content:center;background:linear-gradient(180deg,#14100a,#000);border-top:1px solid #4a3410}
-nav .in{display:flex;width:100%;max-width:560px;padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px))}
-nav button{flex:1;position:relative;background:none;border:0;color:#d9d2c3;font:inherit;font-size:.72rem;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0 8px;cursor:pointer}
-nav svg{width:26px;height:26px;fill:currentColor}
-nav button[aria-current]{color:var(--g);font-weight:700}
-nav button[aria-current]::after{content:"";position:absolute;bottom:0;left:18%;right:18%;height:3px;border-radius:3px;background:var(--g)}
-.sec{padding:14px}
-.back{font:inherit;font-weight:700;color:var(--g);background:none;border:0;padding:4px 0;cursor:pointer}
-h2{font-size:1.4rem;font-weight:900;margin:6px 0 12px}h3{margin:0 0 4px;font-size:1rem}
-.card{background:linear-gradient(160deg,#1d1608,#120d05);border:1px solid var(--l);border-radius:16px;padding:14px}
-.card+.card{margin-top:10px}
-.muted{color:var(--m);font-size:.88rem;margin:0}
-.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.pts{font-weight:900;color:var(--g);white-space:nowrap}.pts.neg{color:var(--no)}
-.pl{font-size:.72rem;font-weight:700;border-radius:999px;padding:2px 10px;white-space:nowrap}
-.pl.disp{background:rgba(255,194,26,.15);color:var(--g)}.pl.ver{background:rgba(56,200,255,.15);color:#52d4ff}
-.pl.ok{background:rgba(61,220,151,.15);color:var(--ok)}.pl.no{background:rgba(255,107,107,.15);color:var(--no)}.pl.soon{background:rgba(183,171,147,.15);color:var(--m)}
-details summary{cursor:pointer;color:var(--g);font-size:.88rem;margin-top:8px}details p{margin:6px 0 0;font-size:.88rem;color:var(--m)}
-.btn{font:inherit;font-weight:700;border:0;border-radius:12px;padding:10px 16px;cursor:pointer;color:#1a1100;background:linear-gradient(180deg,#ffc928,#ff9a00)}
-.btn.alt{background:#241b0b;color:#fff;border:1px solid var(--l)}
-.link{word-break:break-all;background:#0b0905;border:1px dashed #6b4d12;border-radius:10px;padding:10px;font-size:.85rem;margin:10px 0}
-.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}.g3 .card{text-align:center;padding:12px 6px}
-.g3 b{display:block;font-size:1.3rem;color:var(--g)}.g3 span{font-size:.74rem;color:var(--m)}
-.rk{display:flex;align-items:center;gap:12px;padding:10px 4px;border-bottom:1px solid var(--l)}.rk:last-child{border:0}
-.rk .pos{width:30px;text-align:center;font-weight:900;color:var(--m)}.rk.top .pos{color:var(--g)}
-.rk.yo{background:rgba(255,194,26,.1);border-radius:10px}.rk .nm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
-.av{width:72px;height:72px;border-radius:50%;margin:0 auto 10px;display:grid;place-items:center;font-weight:900;font-size:1.8rem;color:#1a1100;background:linear-gradient(135deg,#ffc21a,#ff9a00)}
-.bar{height:8px;border-radius:99px;background:#0b0905;overflow:hidden;margin:8px 0 4px}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ffd44a,#ff9a00)}
-.gate{position:fixed;inset:0;z-index:20;background:var(--bg);display:none;align-items:center;justify-content:center;text-align:center;padding:30px}
-.gate.on{display:flex}.gate p{font-size:1.15rem;font-weight:700;max-width:20ch;margin:12px auto 0}
-.bn{border-radius:12px;padding:8px 12px;font-size:.82rem;margin:12px 14px 0}
-.bn.prev{background:rgba(255,194,26,.1);border:1px solid var(--g);color:var(--g)}.bn.err{background:rgba(255,107,107,.1);border:1px solid var(--no);color:var(--no)}
-.bn button{font:inherit;font-weight:700;margin-left:8px;color:inherit;background:none;border:1px solid currentColor;border-radius:8px;padding:2px 10px;cursor:pointer}
-.toast{position:fixed;left:50%;bottom:calc(100px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#fff;color:#000;font-weight:700;border-radius:999px;padding:8px 18px;z-index:30;opacity:0;transition:opacity .2s;pointer-events:none}
-.toast.on{opacity:1}[hidden]{display:none!important}
-</style></head><body><div class="app">
+<link rel="stylesheet" href="style.css?v=3"></head><body>
+<button class="volver" id="vb">‹ Atrás</button>
+<div class="app">
 <div class="bn prev" id="prev" hidden>Vista previa fuera de Telegram. Ábrela desde el bot para usar tu cuenta.</div>
 <div class="bn err" id="err" hidden><span id="errt"></span><button id="retry">Reintentar</button></div>
-
-<section id="s-inicio"><div class="hero" role="img" aria-label="Nova Minería"></div>
-<div class="pad">
+<section id="s-inicio"><div class="hero" role="img" aria-label="Nova Minería"></div><div class="pad">
 <div class="welcome"><div class="i star" style="--s:52px;--x:40;--y:576;--z:102"></div>
 <div class="wt"><b>Bienvenido a <span>NovaMinería</span></b><small>Juntos hacia la libertad financiera 🚀</small></div>
 <div class="pill"><div class="i" style="--s:34px;--x:795;--y:590;--z:70"></div><div><b id="saldo">0</b><small>Novapoints</small></div></div></div>
@@ -85,21 +22,19 @@ details summary{cursor:pointer;color:var(--g);font-size:.88rem;margin-top:8px}de
 <div class="banner"><div class="gb"></div><div class="i" style="--s:38px;--x:250;--y:1220;--z:72"></div>
 <div class="bt"><b>Generar mi enlace</b><small>Comparte tu enlace y gana Novapoints</small></div><button class="go" id="mk">Crear Enlace ›</button></div>
 </div></section>
-
-<section class="sec" id="s-misiones" hidden><button class="back" data-go="inicio">‹ Inicio</button><h2>Misiones</h2><div id="mis"></div><h2 style="margin-top:20px">Proyectos del ecosistema</h2><div id="proy"></div></section>
-<section class="sec" id="s-referidos" hidden><button class="back" data-go="inicio">‹ Inicio</button><h2>Referidos</h2>
+<section class="sec" id="s-misiones" hidden><h2>Misiones</h2><div id="mis"></div><h2 style="margin-top:20px">Proyectos del ecosistema</h2><div id="proy"></div></section>
+<section class="sec" id="s-referidos" hidden><h2>Referidos</h2>
 <div class="card"><h3>Tu enlace personal</h3><div class="link" id="rl"></div><div class="row"><button class="btn" id="cp">Copiar</button><button class="btn alt" id="sh">Compartir</button></div><p class="muted" id="rn" style="margin-top:10px"></p></div>
 <div class="g3" id="rstats"></div><h2 style="margin-top:18px">Reglas</h2>
 <div class="card"><p class="muted">Cada usuario tiene un solo referente, fijado la primera vez que entra. Solo cuenta la actividad verificada. No se premian cuentas falsas, autocuentas ni registros duplicados.</p></div></section>
-<section class="sec" id="s-ranking" hidden><button class="back" data-go="inicio">‹ Inicio</button><h2>Ranking semanal</h2><div class="card" id="rk"></div><p class="muted" id="rkp" style="margin-top:10px"></p></section>
-<section class="sec" id="s-recompensas" hidden><button class="back" data-go="inicio">‹ Inicio</button><h2>Recompensas</h2><div id="rec"></div>
+<section class="sec" id="s-ranking" hidden><h2>Ranking semanal</h2><div class="card" id="rk"></div><p class="muted" id="rkp" style="margin-top:10px"></p></section>
+<section class="sec" id="s-recompensas" hidden><h2>Recompensas</h2><div id="rec"></div>
 <p class="muted" style="margin-top:12px">Los puntos no equivalen a USDT ni son una obligación de pago. Las recompensas económicas dependen de campañas y de los fondos disponibles.</p></section>
-<section class="sec" id="s-perfil" hidden><button class="back" data-go="inicio">‹ Inicio</button><h2>Mi Perfil</h2>
+<section class="sec" id="s-perfil" hidden><h2>Mi Perfil</h2>
 <div class="card" style="text-align:center"><div class="av" id="av"></div><h3 id="pn"></h3><p class="muted" id="pu"></p><p class="muted" id="pi"></p><div class="bar"><i id="pb"></i></div><p class="muted" id="pl"></p></div>
 <h2 style="margin-top:18px">Historial</h2><div class="card" id="hist"></div></section>
-<section class="sec" id="s-soporte" hidden><button class="back" data-go="inicio">‹ Inicio</button><h2>Soporte</h2><div class="card" id="sp"></div></section>
+<section class="sec" id="s-soporte" hidden><h2>Soporte</h2><div class="card" id="sp"></div></section>
 </div>
-
 <nav aria-label="Secciones"><div class="in">
 <button data-go="inicio" data-n="inicio" aria-current="page"><svg viewBox="0 0 24 24"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"/></svg>Inicio</button>
 <button data-go="ranking" data-n="ranking"><svg viewBox="0 0 24 24"><path d="M4 20h4V10H4zm6 0h4V4h-4zm6 0h4v-7h-4z"/></svg>Ranking</button>
@@ -107,59 +42,6 @@ details summary{cursor:pointer;color:var(--g);font-size:.88rem;margin-top:8px}de
 <button data-go="referidos" data-n="referidos"><svg viewBox="0 0 24 24"><path d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zm0 2c-3 0-6 1.5-6 4v2h12v-2c0-2.5-3-4-6-4zm8-2a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 2c-.5 0-1 .1-1.5.2 1 .9 1.5 2 1.5 3.3V19h4v-2c0-2-2-4-4-4z"/></svg>Referidos</button>
 <button data-go="soporte" data-n="soporte"><svg viewBox="0 0 24 24"><path d="M12 2a9 9 0 0 0-9 9v5a3 3 0 0 0 3 3h2v-7H5v-1a7 7 0 0 1 14 0v1h-3v7h3a3 3 0 0 1-3 3h-2v2h2a5 5 0 0 0 5-5v-8a9 9 0 0 0-9-9z"/></svg>Soporte</button>
 </div></nav>
-
 <div class="gate" id="gate"><div><div style="font-size:3rem">⛏️</div><p>Para poder acceder necesitas tener un nombre de usuario</p></div></div>
 <div class="toast" id="toast" role="status"></div>
-
-<script>
-const BOT="NovaMineriaBot",APP="",SOPORTE="";
-const FN="https://jxjjkakzfhuemupofxtp.supabase.co/functions/v1/telegram-auth";
-const tg=window.Telegram&&Telegram.WebApp,$=id=>document.getElementById(id);
-const esc=t=>String(t==null?"":t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const num=n=>Number(n||0).toLocaleString("es"),fecha=s=>new Date(s).toLocaleDateString("es",{day:"numeric",month:"short"});
-const vacio=t=>'<div class="card"><p class="muted">'+t+'</p></div>';
-let D={saldo:0,referidos:{total:0,activos:0},posicion:null,puntos_semana:0,ranking:[],misiones:[],movimientos:[],proyectos:[],recompensas:[]},uid=0;
-if(tg){tg.ready();tg.expand();try{tg.setHeaderColor("#0b0905");tg.setBackgroundColor("#0b0905")}catch(e){}}
-const tu=tg&&tg.initDataUnsafe&&tg.initDataUnsafe.user;
-const EST={disponible:["disp","Disponible"],pendiente:["ver","En verificación"],verificada:["ok","Completada"],rechazada:["no","Rechazada"]};
-function usuario(u){const n=[u.first_name,u.last_name].filter(Boolean).join(" ")||"Minero";
-$("av").textContent=n.charAt(0).toUpperCase();$("pn").textContent=n;$("pu").textContent=u.username?"@"+u.username:"";$("pi").textContent="ID: "+u.id}
-function enlace(){return !uid?"":APP?"https://t.me/"+BOT+"/"+APP+"?startapp=ref_"+uid:"https://t.me/"+BOT+"?start=ref_"+uid}
-function dibujar(){const d=D;$("saldo").textContent=num(d.saldo);
-$("proy").innerHTML=d.proyectos.length?d.proyectos.map(p=>'<div class="card"><div class="row"><h3>'+esc(p.nombre)+'</h3><span class="pl '+(p.url?'ok">Activo':'soon">Próximamente')+'</span></div><p class="muted">'+esc(p.descripcion)+'</p>'+(p.url?'<p style="margin-top:8px"><a href="'+esc(p.url)+'" style="color:var(--g)" target="_blank" rel="noopener">Visitar</a></p>':'')+'</div>').join(""):vacio("Pronto verás aquí los proyectos del ecosistema.");
-$("mis").innerHTML=d.misiones.length?d.misiones.map(m=>{const e=EST[m.estado]||EST.disponible;return '<div class="card"><div class="row"><h3>'+esc(m.titulo)+'</h3><span class="pts">+'+num(m.puntos)+'</span></div><p class="muted">'+esc(m.descripcion)+'</p><div style="margin-top:8px"><span class="pl '+e[0]+'">'+e[1]+'</span></div><details><summary>Ver instrucciones</summary><p><b>Instrucciones:</b> '+esc(m.instrucciones||"—")+'</p><p><b>Condiciones:</b> '+esc(m.condiciones||"—")+'</p><p><b>Verificación:</b> '+esc(m.verificacion)+'</p></details></div>'}).join(""):vacio("Aún no hay misiones activas. Vuelve pronto: se publican nuevas actividades cada semana.");
-const l=enlace();$("rl").textContent=l||"Abre la app desde Telegram para ver tu enlace.";$("rn").textContent=l?"Quien entre con tu enlace quedará registrado como tu invitado.":"";
-$("rstats").innerHTML='<div class="card"><b>'+num(d.referidos.total)+'</b><span>Invitados</span></div><div class="card"><b>'+num(d.referidos.activos)+'</b><span>Activos</span></div><div class="card"><b>'+num(d.puntos_semana)+'</b><span>Puntos esta semana</span></div>';
-$("rk").innerHTML=d.ranking.length?d.ranking.map(r=>'<div class="rk'+(r.pos<=3?' top':'')+(r.yo?' yo':'')+'"><span class="pos">'+r.pos+'</span><span class="nm">@'+esc(r.username)+(r.yo?' (tú)':'')+'</span><span class="pts">'+num(r.puntos)+'</span></div>').join(""):'<p class="muted">Aún no hay actividad esta semana.</p>';
-$("rkp").textContent=d.posicion?"Tu posición: #"+d.posicion+" con "+num(d.puntos_semana)+" puntos esta semana.":"Aún no tienes puntos esta semana.";
-$("rec").innerHTML=d.recompensas.length?d.recompensas.map(r=>{const s=(r.estado==="activa"&&!r.fondos)?"proxima":r.estado;return '<div class="card"><div class="row"><h3>'+esc(r.titulo)+'</h3><span class="pl '+(s==="activa"?'ok">Activa':s==="finalizada"?'soon">Finalizada':'disp">Próximamente')+'</span></div><p class="muted">'+esc(r.descripcion)+'</p>'+(r.condiciones?'<details><summary>Condiciones</summary><p>'+esc(r.condiciones)+'</p></details>':'')+'</div>'}).join(""):vacio("Pronto anunciaremos las primeras campañas y premios.");
-$("pb").style.width=Math.max(0,Math.min(100,(d.saldo%1000)/10))+"%";$("pl").textContent="Nivel "+(Math.floor(d.saldo/1000)+1)+" · "+num(d.saldo%1000)+" / 1.000 puntos para el siguiente";
-$("hist").innerHTML=d.movimientos.length?d.movimientos.map(h=>'<div class="rk"><span class="nm">'+esc(h.motivo)+'<br><span class="muted">'+fecha(h.creado)+'</span></span><span class="pts'+(h.puntos<0?' neg':'')+'">'+(h.puntos>0?"+":"")+num(h.puntos)+'</span></div>').join(""):'<p class="muted">Todavía no tienes movimientos.</p>';
-$("sp").innerHTML='<h3>¿Necesitas ayuda?</h3>'+(SOPORTE?'<p class="muted" style="margin-bottom:12px">Escríbenos y te respondemos lo antes posible.</p><a class="btn" style="display:inline-block;text-decoration:none" href="https://t.me/'+esc(SOPORTE)+'" target="_blank" rel="noopener">Abrir chat de soporte</a>':'<p class="muted">Pronto agregaremos aquí el contacto de soporte.</p>')}
-async function cargar(){$("err").hidden=true;try{
-const r=await fetch(FN,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({initData:tg.initData})});
-const j=await r.json().catch(()=>({}));
-if(r.status===403&&j.error==="sin_username"){$("gate").classList.add("on");return}
-if(!r.ok)throw new Error(j.error||("HTTP "+r.status));D=j;uid=j.usuario.id;dibujar()}
-catch(e){$("errt").textContent="No pudimos conectar con el servidor ("+e.message+").";$("err").hidden=false}}
-function toast(t){const e=$("toast");e.textContent=t;e.classList.add("on");setTimeout(()=>e.classList.remove("on"),1800)}
-async function copiar(){const l=enlace();if(!l)return toast("Aún no hay enlace");try{await navigator.clipboard.writeText(l);toast("Enlace copiado ✓")}catch(e){toast("Mantén presionado el enlace para copiarlo")}}
-function ir(s){document.querySelectorAll("section").forEach(x=>x.hidden=x.id!=="s-"+s);
-document.querySelectorAll("nav button").forEach(b=>b.dataset.n===s?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));scrollTo({top:0,behavior:"smooth"})}
-document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)ir(b.dataset.go)});
-$("mk").addEventListener("click",()=>{ir("referidos");copiar()});$("cp").addEventListener("click",copiar);$("retry").addEventListener("click",cargar);
-$("sh").addEventListener("click",()=>{const l=enlace();if(!l)return toast("Aún no hay enlace");
-const u="https://t.me/share/url?url="+encodeURIComponent(l)+"&text="+encodeURIComponent("Únete a Nova Minería");
-if(tg&&tg.openTelegramLink)tg.openTelegramLink(u);else open(u,"_blank")});
-dibujar();
-if(!tu){$("prev").hidden=false;usuario({id:0,first_name:"Vista previa"})}
-else if(!tu.username)$("gate").classList.add("on");
-else{usuario(tu);uid=tu.id;dibujar();cargar()} (function(){
-const st=document.createElement("style");
-st.textContent="body{font-size:0}.app>section,.app>.bn,nav,.gate,.toast{font-size:16px}.back{display:none}.sec{padding-top:58px}.volver{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));left:12px;z-index:15;display:none;align-items:center;font:inherit;font-weight:700;font-size:.95rem;color:#1a1100;background:linear-gradient(180deg,#ffc928,#ff9a00);border:0;border-radius:999px;padding:9px 16px;box-shadow:0 4px 14px rgba(0,0,0,.5);cursor:pointer}.volver.on{display:flex}";
-document.head.appendChild(st);
-const b=document.createElement("button");b.className="volver";b.textContent="‹ Atrás";b.onclick=()=>ir("inicio");document.body.appendChild(b);
-const o=ir;ir=function(s){o(s);b.classList.toggle("on",s!=="inicio");if(tg&&tg.BackButton){s==="inicio"?tg.BackButton.hide():tg.BackButton.show()}};
-if(tg&&tg.BackButton)tg.BackButton.onClick(()=>ir("inicio"));
-})();w
-</script></body></html>
+<script src="app.js?v=3"></script></body></html>

@@ -3,24 +3,20 @@
 <meta name="theme-color" content="#0b0905"><title>Nova Minería</title>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3"></head><body>
+<link rel="stylesheet" href="style.css?v=4"></head><body>
 <button class="volver" id="vb">‹ Atrás</button>
 <div class="app">
 <div class="bn prev" id="prev" hidden>Vista previa fuera de Telegram. Ábrela desde el bot para usar tu cuenta.</div>
 <div class="bn err" id="err" hidden><span id="errt"></span><button id="retry">Reintentar</button></div>
-<section id="s-inicio"><div class="hero" role="img" aria-label="Nova Minería"></div><div class="pad">
-<div class="welcome"><div class="i star" style="--s:52px;--x:40;--y:576;--z:102"></div>
-<div class="wt"><b>Bienvenido a <span>NovaMinería</span></b><small>Juntos hacia la libertad financiera 🚀</small></div>
-<div class="pill"><div class="i" style="--s:34px;--x:795;--y:590;--z:70"></div><div><b id="saldo">0</b><small>Novapoints</small></div></div></div>
-<div class="grid">
-<button class="tile mis" data-go="misiones"><div class="i" style="--s:60px;--x:61;--y:745;--z:104"></div><div class="tx"><b>Misiones</b><small>Completa tareas<br>y gana puntos</small></div><em>›</em></button>
-<button class="tile ref" data-go="referidos"><div class="i" style="--s:60px;--x:548;--y:734;--z:128"></div><div class="tx"><b>Referidos</b><small>Invita amigos y<br>gana más</small></div><em>›</em></button>
-<button class="tile rank" data-go="ranking"><div class="i" style="--s:60px;--x:62;--y:898;--z:106"></div><div class="tx"><b>Ranking</b><small>Los más activos</small></div><em>›</em></button>
-<button class="tile rec" data-go="recompensas"><div class="i" style="--s:60px;--x:566;--y:898;--z:104"></div><div class="tx"><b>Recompensas</b><small>Premios y sorteos</small></div><em>›</em></button>
-<button class="tile perf" data-go="perfil"><div class="i" style="--s:60px;--x:62;--y:1051;--z:98"></div><div class="tx"><b>Mi Perfil</b><small>Tu información</small></div><em>›</em></button>
-<button class="tile sop" data-go="soporte"><div class="i" style="--s:60px;--x:568;--y:1048;--z:104"></div><div class="tx"><b>Soporte</b><small>¿Necesitas ayuda?</small></div><em>›</em></button></div>
-<div class="banner"><div class="gb"></div><div class="i" style="--s:38px;--x:250;--y:1220;--z:72"></div>
-<div class="bt"><b>Generar mi enlace</b><small>Comparte tu enlace y gana Novapoints</small></div><button class="go" id="mk">Crear Enlace ›</button></div>
+<section id="s-inicio"><div class="home" role="group" aria-label="Nova Minería">
+<button class="hs" data-go="misiones" aria-label="Misiones" style="left:1.95%;top:52.85%;width:47.07%;height:10.53%"></button>
+<button class="hs" data-go="referidos" aria-label="Referidos" style="left:51.07%;top:52.85%;width:46.97%;height:10.53%"></button>
+<button class="hs" data-go="ranking" aria-label="Ranking" style="left:1.95%;top:64.69%;width:47.07%;height:9.65%"></button>
+<button class="hs" data-go="recompensas" aria-label="Recompensas" style="left:51.07%;top:64.69%;width:46.97%;height:9.65%"></button>
+<button class="hs" data-go="perfil" aria-label="Mi Perfil" style="left:1.95%;top:75.66%;width:47.07%;height:9.36%"></button>
+<button class="hs" data-go="soporte" aria-label="Soporte" style="left:51.07%;top:75.66%;width:46.97%;height:9.36%"></button>
+<button class="hs" id="mk" aria-label="Generar mi enlace" style="left:1.95%;top:86.84%;width:96.09%;height:10.6%"></button>
+<div class="sal" id="saldo">0</div>
 </div></section>
 <section class="sec" id="s-misiones" hidden><h2>Misiones</h2><div id="mis"></div><h2 style="margin-top:20px">Proyectos del ecosistema</h2><div id="proy"></div></section>
 <section class="sec" id="s-referidos" hidden><h2>Referidos</h2>

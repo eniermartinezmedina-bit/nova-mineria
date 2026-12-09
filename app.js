@@ -57,3 +57,13 @@ dibujar();
 if(!tu){$("prev").hidden=false;usuario({id:0,first_name:"Vista previa"})}
 else if(!tu.username)$("gate").classList.add("on");
 else{usuario(tu);uid=tu.id;dibujar();cargar()}s
+function ranking(){
+const a=D.ranking||[],s=i=>a[i]||null;
+const av=(r,c)=>'<div class="pa '+c+'">'+(r?esc(r.username.charAt(0).toUpperCase()):"?")+'</div>';
+const nm=r=>r?'@'+esc(r.username)+(r.yo?' (tú)':''):'Lugar disponible';
+const pt=r=>r?num(r.puntos):'0';
+const col=(i,c,m)=>{const r=s(i);return '<div class="pc '+c+(r&&r.yo?' yo':'')+'"><div class="pm">'+m+'</div>'+av(r,c)+'<b class="pn">'+nm(r)+'</b><span class="pp">'+pt(r)+' pts</span><div class="pb2"><span>'+(i+1)+'</span></div></div>'};
+let h='<div class="podio">'+col(1,"p2","🥈")+col(0,"p1","👑")+col(2,"p3","🥉")+'</div>';
+for(let i=3;i<10;i++){const r=s(i);h+='<div class="rk'+(r&&r.yo?' yo':'')+(r?'':' vac')+'"><span class="pos">'+(i+1)+'</span><span class="pa sm">'+(r?esc(r.username.charAt(0).toUpperCase()):'·')+'</span><span class="nm">'+nm(r)+'</span><span class="pts">'+pt(r)+'</span></div>'}
+$("rk").innerHTML=h;$("rk").classList.add("rk10")}
+(function(){const o=dibujar;dibujar=function(){o();ranking()};ranking()})();

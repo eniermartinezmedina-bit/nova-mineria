@@ -3,20 +3,23 @@
 <meta name="theme-color" content="#0b0905"><title>Nova Minería</title>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4"></head><body>
+<link rel="stylesheet" href="style.css?v=5"></head><body>
 <button class="volver" id="vb">‹ Atrás</button>
 <div class="app">
 <div class="bn prev" id="prev" hidden>Vista previa fuera de Telegram. Ábrela desde el bot para usar tu cuenta.</div>
 <div class="bn err" id="err" hidden><span id="errt"></span><button id="retry">Reintentar</button></div>
-<section id="s-inicio"><div class="home" role="group" aria-label="Nova Minería">
-<button class="hs" data-go="misiones" aria-label="Misiones" style="left:1.95%;top:52.85%;width:47.07%;height:10.53%"></button>
-<button class="hs" data-go="referidos" aria-label="Referidos" style="left:51.07%;top:52.85%;width:46.97%;height:10.53%"></button>
-<button class="hs" data-go="ranking" aria-label="Ranking" style="left:1.95%;top:64.69%;width:47.07%;height:9.65%"></button>
-<button class="hs" data-go="recompensas" aria-label="Recompensas" style="left:51.07%;top:64.69%;width:46.97%;height:9.65%"></button>
-<button class="hs" data-go="perfil" aria-label="Mi Perfil" style="left:1.95%;top:75.66%;width:47.07%;height:9.36%"></button>
-<button class="hs" data-go="soporte" aria-label="Soporte" style="left:51.07%;top:75.66%;width:46.97%;height:9.36%"></button>
-<button class="hs" id="mk" aria-label="Generar mi enlace" style="left:1.95%;top:86.84%;width:96.09%;height:10.6%"></button>
-<div class="sal" id="saldo">0</div>
+<section id="s-inicio"><div class="hm">
+<div class="sl hero" style="--w:1024;--h:556;--x:0;--y:0" role="img" aria-label="Nova Minería"></div>
+<div class="sl wl" style="--w:1000;--h:138;--x:12;--y:557"><div class="sd" id="saldo">0</div></div>
+<div class="tg">
+<button class="sl" data-go="misiones" aria-label="Misiones" style="--w:498;--h:160;--x:12;--y:715"></button>
+<button class="sl" data-go="referidos" aria-label="Referidos" style="--w:498;--h:160;--x:514;--y:715"></button>
+<button class="sl" data-go="ranking" aria-label="Ranking" style="--w:498;--h:148;--x:12;--y:877"></button>
+<button class="sl" data-go="recompensas" aria-label="Recompensas" style="--w:498;--h:148;--x:514;--y:877"></button>
+<button class="sl" data-go="perfil" aria-label="Mi Perfil" style="--w:498;--h:144;--x:12;--y:1027"></button>
+<button class="sl" data-go="soporte" aria-label="Soporte" style="--w:498;--h:144;--x:514;--y:1027"></button>
+</div>
+<button class="sl ban" id="mk" aria-label="Generar mi enlace" style="--w:1000;--h:161;--x:12;--y:1180"></button>
 </div></section>
 <section class="sec" id="s-misiones" hidden><h2>Misiones</h2><div id="mis"></div><h2 style="margin-top:20px">Proyectos del ecosistema</h2><div id="proy"></div></section>
 <section class="sec" id="s-referidos" hidden><h2>Referidos</h2>

@@ -42,3 +42,21 @@ details summary{cursor:pointer;color:var(--g);font-size:.88rem;margin-top:8px}de
 .bn button{font:inherit;font-weight:700;margin-left:8px;color:inherit;background:none;border:1px solid currentColor;border-radius:8px;padding:2px 10px;cursor:pointer}
 .toast{position:fixed;left:50%;bottom:calc(100px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#fff;color:#000;font-weight:700;border-radius:999px;padding:8px 18px;z-index:30;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}[hidden]{display:none!important}
+.rk10{padding:14px 10px}
+.podio{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:8px;align-items:end;margin-bottom:14px}
+.pc{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0}
+.pm{font-size:1.4rem;line-height:1}.pc.p1 .pm{font-size:1.9rem}
+.pa{display:grid;place-items:center;border-radius:50%;font-weight:900;color:#1a1100;width:54px;height:54px;font-size:1.3rem;margin:4px 0;border:3px solid #fff}
+.pc.p1 .pa{width:68px;height:68px;font-size:1.6rem}
+.pa.p1{background:linear-gradient(135deg,#fff1a8,#ffb300);border-color:#ffd44a;box-shadow:0 0 18px rgba(255,190,0,.7)}
+.pa.p2{background:linear-gradient(135deg,#f4f6fa,#a9b3c4);border-color:#d7dde8}
+.pa.p3{background:linear-gradient(135deg,#ffd9b0,#c9783a);border-color:#d8914f}
+.pn{font-size:.8rem;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pp{font-size:.78rem;color:var(--g);font-weight:700;margin-bottom:6px}
+.pb2{width:100%;display:grid;place-items:center;border-radius:12px 12px 0 0;font-weight:900;font-size:1.6rem;color:#1a1100}
+.p1 .pb2{height:74px;background:linear-gradient(180deg,#ffd44a,#d98a00)}
+.p2 .pb2{height:54px;background:linear-gradient(180deg,#e8ecf3,#9aa5b8)}
+.p3 .pb2{height:40px;background:linear-gradient(180deg,#e9a56a,#a8601f)}
+.pc.yo .pn{color:var(--g)}
+.pa.sm{width:30px;height:30px;font-size:.85rem;border-width:2px;background:#2a1f0a;color:var(--g);border-color:#6b4d12;margin:0}
+.rk.vac{opacity:.45}

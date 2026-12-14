@@ -66,4 +66,13 @@ const col=(i,c,m)=>{const r=s(i);return '<div class="pc '+c+(r&&r.yo?' yo':'')+'
 let h='<div class="podio">'+col(1,"p2","🥈")+col(0,"p1","👑")+col(2,"p3","🥉")+'</div>';
 for(let i=3;i<10;i++){const r=s(i);h+='<div class="rk'+(r&&r.yo?' yo':'')+(r?'':' vac')+'"><span class="pos">'+(i+1)+'</span><span class="pa sm">'+(r?esc(r.username.charAt(0).toUpperCase()):'·')+'</span><span class="nm">'+nm(r)+'</span><span class="pts">'+pt(r)+'</span></div>'}
 $("rk").innerHTML=h;$("rk").classList.add("rk10")}
-(function(){const o=dibujar;dibujar=function(){o();ranking()};ranking()})();
+(function(){const o=dibujar;dibujar=function(){o();ranking()};ranking()})(); 
+function misiones3(){
+const l=D.misiones||[];if(!l.length)return;
+$("mis").innerHTML=l.map(m=>{const e=EST[m.estado]||EST.disponible;
+const u=m.url?m.url+(m.url.indexOf("?")>-1?"&":"?")+"tg="+uid+"&m="+m.id:"";
+const b=m.estado!=="verificada"&&u?'<a class="btn" style="display:inline-block;text-decoration:none;margin-top:10px" href="'+esc(u)+'" target="_blank" rel="noopener">Completar en la página de recarga</a>':"";
+const v=m.repetible&&m.veces?'<span class="pl ok" style="margin-left:6px">Completada '+m.veces+(m.veces===1?" vez":" veces")+'</span>':"";
+const p=m.repetible?"+"+num(m.puntos)+" por recarga":"+"+num(m.puntos);
+return card(esc(m.titulo),'<span class="pts">'+p+'</span>',esc(m.descripcion),'<div style="margin-top:8px">'+pill(e[0],e[1])+v+'</div>'+b+'<details><summary>Ver instrucciones</summary><p><b>Instrucciones:</b> '+esc(m.instrucciones||"—")+'</p><p><b>Condiciones:</b> '+esc(m.condiciones||"—")+'</p></details>')}).join("")}
+(function(){const o=dibujar;dibujar=function(){o();misiones3()}})();

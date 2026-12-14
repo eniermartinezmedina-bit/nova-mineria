@@ -1,4 +1,4 @@
-const BOT="NovaMineriaBot",APP="",SOPORTE="",REPO="eniermartinezmedina-bit/nova-mineria";
+const BOT="NovaMineriaBot",APP="nova",SOPORTE="",REPO="eniermartinezmedina-bit/nova-mineria";
 const FN="https://jxjjkakzfhuemupofxtp.supabase.co/functions/v1/telegram-auth";
 const tg=window.Telegram&&Telegram.WebApp,$=id=>document.getElementById(id);
 const esc=t=>String(t==null?"":t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
